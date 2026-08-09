@@ -50,18 +50,18 @@ export function Header() {
             <div className="flex items-center space-x-2 md:space-x-4">
               <div className="hidden lg:flex items-center space-x-6 text-sm">
                 <a
-                  href="tel:+919871175107"
+                  href="tel:+919910620060"
                   className="flex items-center space-x-2 text-black/90 hover:text-black transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>+91 98711 75107</span>
+                  <span>+91 99106 20060</span>
                 </a>
                 <a
-                  href="mailto:llcvikash7@gmail.com"
+                  href="mailto:jkpropertymart@gmail.com"
                   className="flex items-center space-x-2 text-black/90 hover:text-black transition-colors"
                 >
                   <Mail className="h-4 w-4" />
-                  <span>llcvikash7@gmail.com</span>
+                  <span>jkpropertymart@gmail.com</span>
                 </a>
               </div>
 
@@ -86,13 +86,13 @@ export function Header() {
                     ))}
                     <div className="pt-6 mt-6 border-t">
                       <div className="flex flex-col space-y-4 px-4">
-                        <a href="tel:+919871175107" className="flex items-center space-x-3 text-sm py-2">
+                        <a href="tel:+919910620060" className="flex items-center space-x-3 text-sm py-2">
                           <Phone className="h-4 w-4" />
-                          <span>+91 98711 75107</span>
+                          <span>+91 99106 20060</span>
                         </a>
-                        <a href="mailto:llcvikash7@gmail.com" className="flex items-center space-x-3 text-sm py-2">
+                        <a href="mailto:jkpropertymart@gmail.com" className="flex items-center space-x-3 text-sm py-2">
                           <Mail className="h-4 w-4" />
-                          <span>llcvikash7@gmail.com</span>
+                          <span>jkpropertymart@gmail.com</span>
                         </a>
                         <div className="text-xs text-muted-foreground mt-4 py-2 leading-relaxed">
                           JK Property Mart, A-007A, Puri High Street, Sector 81, Faridabad

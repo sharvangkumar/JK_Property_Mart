@@ -2,7 +2,7 @@
 
 export function WhatsAppButton() {
   const handleWhatsAppClick = () => {
-    const phoneNumber = "919871175107"
+    const phoneNumber = "919910620060"
     const message =
       "Hi JK Property Mart! I'm interested in your property services in Faridabad. Can you help me find the right property?"
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`

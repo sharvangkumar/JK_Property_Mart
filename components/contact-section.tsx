@@ -27,11 +27,11 @@ export function ContactSection() {
                 <p className="text-sm">JK Property Mart, A-007A, Puri High Street, Sector 81, Faridabad</p>
                 <div className="flex items-center gap-2 text-sm">
                   <Phone className="h-4 w-4" />
-                  <span>+91 98711 75107</span>
+                  <span>+91 99106 20060</span>
                 </div>
                 <div className="flex items-center gap-2 text-sm">
                   <Mail className="h-4 w-4" />
-                  <span>llcvikash7@gmail.com</span>
+                  <span>jkpropertymart@gmail.com</span>
                 </div>
                 <div className="flex items-center gap-2 text-sm">
                   <Clock className="h-4 w-4" />

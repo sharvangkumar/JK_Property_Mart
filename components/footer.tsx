@@ -82,18 +82,18 @@ export function Footer() {
                 <span className="opacity-80">JK Property Mart, A-007A, Puri High Street, Sector 81, Faridabad</span>
               </div>
               <a
-                href="tel:+919871175107"
+                href="tel:+919910620060"
                 className="flex items-center space-x-2 opacity-80 hover:opacity-100 transition-opacity"
               >
                 <Phone className="h-4 w-4" />
-                <span>+91 98711 75107</span>
+                <span>+91 99106 20060</span>
               </a>
               <a
-                href="mailto:llcvikash7@gmail.com"
+                href="mailto:jkpropertymart@gmail.com"
                 className="flex items-center space-x-2 opacity-80 hover:opacity-100 transition-opacity"
               >
                 <Mail className="h-4 w-4" />
-                <span>llcvikash7@gmail.com</span>
+                <span>jkpropertymart@gmail.com</span>
               </a>
             </div>
           </div>
